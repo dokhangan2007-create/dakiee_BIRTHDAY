@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mời Bạn Dự Tiệc Sinh Nhật</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Modal Questions Popup -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <h2 class="modal-title">🎯 Trả Lời Câu Hỏi Để Vào Tiệc</h2>
+            <p class="modal-subtitle">Trả lời đúng thì mới vào được nha! 😉</p>
+            
+            <form id="birthdayForm" class="form">
+                <!-- Question 1 -->
+                <div class="form-group">
+                    <label for="question1" class="form-label">
+                        ❓ Khang có mấy nyc?
+                    </label>
+                    <input 
+                        type="text" 
+                        id="question1" 
+                        name="question1" 
+                        class="form-input" 
+                        placeholder="Nhập câu trả lời..."
+                    >
+                </div>
+
+                <!-- Question 2 -->
+                <div class="form-group">
+                    <label for="question2" class="form-label">
+                        ❓ Dũng có bị ngu ko?
+                    </label>
+                    <input 
+                        type="text" 
+                        id="question2" 
+                        name="question2" 
+                        class="form-input" 
+                        placeholder="Nhập câu trả lời..."
+                    >
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit-modal">Kiểm Tra Đáp Án</button>
+            </form>
+
+            <!-- Error Message -->
+            <div id="errorMessage" class="error-message" style="display: none;">
+                <p>❌ Sai rồi! Hãy thử lại 😆</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="balloons" id="balloons"></div>
+    
+    <div id="mainContent" style="display: none;">
+        <!-- Left Image -->
+        <div class="side-image left-image">
+            <img src="./z7488544140883_e5478fb5ef8ba6d8591f72b2333aeacf.jpg" alt="Ảnh Khang" class="side-img" data-placeholder="Khang">
+        </div>
+
+        <!-- Center Content -->        
+        <div class="center-content">
+            <div class="container">
+                <!-- Header Section -->
+                <header class="header">
+                    <h1 class="title">🎉 MỜI BẠN ĐẾN VỚI BUỔI SINH NHẬT CỦA AE TÔI 🎉</h1>
+                    <p class="subtitle">Đỗ An Khang & Nguyễn Quang Dũng</p>
+                    <p class="date-time"> </p>                    <p class="penalty-warning">⚠️  Nãy trả lời sai mấy lần thì đến phạt uống từng đấy chén, câu 2 khó mà trả lời đúng được ⚠️</p>                </header>
+
+                <!-- Gallery Section -->
+                <section class="gallery-section">
+                    <h2 class="gallery-title">Mời ae đến bợm</h2>
+                    <div class="gallery">
+                        <!-- Center Image -->
+                        <div class="gallery-item">
+                            <img src="./z7488544147186_2ac5c8e85bacf2f6d334a6e434d56537.jpg" alt="Ảnh tiệc" class="gallery-img" data-placeholder="Tiệc">
+                            <p class="img-label"></p>
+                        </div>
+                    </div>
+                    
+                </section>
+
+                <!-- Party Info Section -->
+                <section class="info-section">
+                    <h2 class="info-title">🎈 Thông Tin Tiệc</h2>
+                    <div class="info-content">
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div class="info-text">
+                                <h3>Địa Điểm</h3>
+                                <p>Quán Sam, chân cầu Chương Dương</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">🕐</span>
+                            <div class="info-text">
+                                <h3>Thời Gian</h3>
+                                <p>Ăn 7h đi cho nó sớm</p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </section>
+
+                <!-- Footer -->
+                <footer class="footer">
+                    <p>Chúng tôi rất mong chờ được gặp bạn! 🎂💝</p>
+                    <p class="footer-note">Cảm ơn bạn vì đã tham gia tiệc sinh nhật của chúng tôi</p>
+                </footer>
+            </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="side-image right-image">
+            <img src="./z7488544143609_7e0f138a880162e70e9cf132f53fe7f7.jpg" alt="Ảnh Dũng" class="side-img" data-placeholder="Dũng">
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
